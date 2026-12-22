@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PixelBatch.Cli/PixelBatch.Cli.csproj" />
+    <Project Path="src/PixelBatch.Core/PixelBatch.Core.csproj" />
+    <Project Path="src/PixelBatch.Desktop/PixelBatch.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PixelBatch.Tests/PixelBatch.Tests.csproj" />
+  </Folder>
+</Solution>

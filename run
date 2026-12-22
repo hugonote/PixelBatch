@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+export PATH="/opt/homebrew/opt/dotnet@10/bin:/usr/local/opt/dotnet@10/bin:$PATH"
+exec dotnet run --project "$(dirname "$0")/src/PixelBatch.Desktop" -- "$@"
