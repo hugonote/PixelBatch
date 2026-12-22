@@ -1,3 +1,4 @@
+# Махров А. Л. 241-3211
 # PixelBatch
 
 Batch image processor built with .NET 10, Avalonia, and ImageMagick 7.
